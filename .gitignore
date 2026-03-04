@@ -1,0 +1,25 @@
+# Python cache and virtual env
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+venv/
+.venv/
+env/
+
+# Model and dataset artifacts
+data-set-uzbek-voices/
+model/
+vosk-model-small-uz-0.22/
+deepspeech-0.9.3-models.pbmm
+*.pbmm
+*.zip
+
+# Generated outputs
+results.json
+results.csv
+
+# OS/editor noise
+.DS_Store
+Thumbs.db

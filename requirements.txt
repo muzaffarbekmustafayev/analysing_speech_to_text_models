@@ -1,0 +1,7 @@
+openai-whisper
+vosk
+transformers
+torch
+torchaudio
+librosa
+soundfile
